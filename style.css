@@ -1,0 +1,289 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5faf9;
+    color: #183640;
+}
+
+header {
+    background-color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #123b4a;
+}
+
+.logo span {
+    color: #087f83;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123b4a;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #087f83;
+}
+
+/* HOME PAGE */
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(
+        rgba(10, 65, 75, 0.75),
+        rgba(10, 65, 75, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1551601651-2a8555f1a136")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #79d5c5;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: #087f83;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #123b4a;
+}
+
+/* COMMON SECTIONS */
+
+.welcome,
+.services,
+.about {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #123b4a;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #087f83;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #657a80;
+    line-height: 1.7;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    background: #123b4a;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 16px;
+}
+
+/* ABOUT PAGE */
+
+.about {
+    background: white;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #657a80;
+}
+
+/* SERVICES PAGE */
+
+.services {
+    background: #f5faf9;
+}
+
+/* CONTACT PAGE */
+
+.contact {
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.contact-info p {
+    margin: 20px 0;
+    color: #657a80;
+    line-height: 1.6;
+}
+
+/* FORM */
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d5e3e0;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 1px solid #087f83;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #123b4a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
